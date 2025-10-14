@@ -1,11 +1,11 @@
-# TAREA 06 : INSTALACIÓN DE UN SGE
+# TAREA 06 : INSTALACIÓN DE UN SGE 🐋⚓
 
 
-## ESTRUCTURA DEL ARCHIVO `docker-compose.yml` ( NIVEL 1 + NIVEL 2 )
+## ESTRUCTURA DEL ARCHIVO `docker-compose.yml` ( NIVEL 1 + NIVEL 2 ) 🏗️
 
 **En esta práctica definiremos un entorno de contenedores multi-servicio para desplegar PrestaShop de forma local. Está compuesto por tres servicios principales:**
 
-### SERVICIOS DEFINIDOS
+### SERVICIOS DEFINIDOS 🧰
 
 **- **`db`**: Servicio de base de datos MariaDB que almacena toda la información de PrestaShop. Usa un volumen para persistir los datos en `/var/lib/mysql` y carga sus credenciales desde el archivo `.env`.**
 
@@ -69,7 +69,7 @@ volumes:
 
 ---
 
-### ARCHIVO `.env` Y VOLÚMENES DE DOCKER ( NIVEL 2: SEGURIDAD, BUENA PRÁCTICA )
+### ARCHIVO `.env` Y VOLÚMENES DE DOCKER ( NIVEL 2: SEGURIDAD, BUENA PRÁCTICA ) 🔧
 
 - **Para cumplir con buenas prácticas de seguridad, todas las credenciales (contraseñas, correos, nombres, etc.) se han extraen del archivo `docker-compose.yml` y se almacenan en un archivo llamado `.env` desde el cual se interpolarán las variables de entorno. Este archivo contiene:**
 
@@ -89,7 +89,7 @@ ADMIN_PASSWD=renaido
 
 ---
 
-## HEALTHCHECK ( NIVEL 3 )
+## HEALTHCHECK ( NIVEL 3 ) 💡
 
 -  **Archivo de configuración .yml con HEALTHCHECK integrado** 
 
@@ -97,10 +97,10 @@ ADMIN_PASSWD=renaido
 
 ---
 
-## VALIDAMOS LA CORRECTA CONFIGURACIÓN DEL ARCHIVO ```.yml``` HACIENDO USO DEL COMANDO ```docker compose up```
+## VALIDAMOS LA CORRECTA CONFIGURACIÓN DEL ARCHIVO ```.yml``` HACIENDO USO DEL COMANDO ```docker compose up``` 🌐
 
 ![yaml](img/1.png)
 
-- **UNA VEZ INICIADO TODO CORRECTAMENTE PODREMOS ACCEDER MEDIANTE EL BUSCADOR A PRESTASHOP UTILIZANDO LOCALHOST ( 127.0.0.1 ) + PUERTO DE ESCUCHA DEL SERVICIO**
+- **UNA VEZ INICIADO TODO CORRECTAMENTE PODREMOS ACCEDER MEDIANTE EL BUSCADOR A PRESTASHOP UTILIZANDO LOCALHOST ( 127.0.0.1 ) + PUERTO DE ESCUCHA DEL SERVICIO** 📡
 
 ![yaml](img/2.png)
