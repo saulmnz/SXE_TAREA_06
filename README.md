@@ -12,6 +12,8 @@
 
 ---
 
+<br>
+
 ## SERVICIOS DEFINIDOS 🧰
 
 **- **`db`**: Servicio de base de datos MariaDB que almacena toda la información de PrestaShop. Usa un volumen para persistir los datos en `/var/lib/mysql` y carga sus credenciales desde el archivo `.env`.**
@@ -98,6 +100,8 @@ ADMIN_PASSWD=renaido
 
 ---
 
+<br>
+
 ## HEALTHCHECK ( NIVEL 3 ) 💡
 
 -  **Archivo de configuración .yml con HEALTHCHECK integrado** 
@@ -105,6 +109,8 @@ ADMIN_PASSWD=renaido
 ![yaml](img/3.png)
 
 ---
+
+<br>
 
 ## VALIDAMOS LA CORRECTA CONFIGURACIÓN DEL ARCHIVO ```.yml``` HACIENDO USO DEL COMANDO ```docker compose up``` 🌐
 
