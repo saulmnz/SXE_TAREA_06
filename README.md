@@ -100,7 +100,7 @@ ADMIN_PASSWD=AdminSaul21!
 
 ## 3. HEALTHCHECK ( NIVEL 3 ) 💡
 
--  **Archivo de configuración .yml con HEALTHCHECK integrado** 
+-  **ARCHIVO DE CONFIGURACIÓN .yml CON HEALTHCHECK INTEGRADO** 
 
 ![yaml](img/3.png)
 
