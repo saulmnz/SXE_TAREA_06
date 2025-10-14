@@ -8,7 +8,7 @@
 
 ## ESTRUCTURA DEL ARCHIVO `docker-compose.yml` ( NIVEL 1 + NIVEL 2 ) 🏗️
 
-> [!NOTA]
+> [!ℹ️]
 > **En esta práctica definiremos un entorno de contenedores multi-servicio para desplegar PrestaShop de forma local. Está compuesto por tres servicios principales:**
 
 ### SERVICIOS DEFINIDOS 🧰
