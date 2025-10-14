@@ -88,7 +88,7 @@ MYSQL_DATABASE=prestashop
 MYSQL_USER=admin
 MYSQL_PASSWORD=renaido
 ADMIN_MAIL=salvarezmonzon@danielcastelao.org
-ADMIN_PASSWD=renaido
+ADMIN_PASSWD=AdminSaul21!
 ```
 
 
