@@ -106,8 +106,6 @@ ADMIN_PASSWD=renaido
 
 ![yaml](img/3.png)
 
----
-
 <br>
 
 - **VALIDAMOS LA CORRECTA CONFIGURACIÓN DEL ARCHIVO ```.yml``` HACIENDO USO DEL COMANDO ```docker compose up```** 🌐
