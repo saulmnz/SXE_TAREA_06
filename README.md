@@ -76,6 +76,8 @@ volumes:
 
 ---
 
+<br>
+
 ### ARCHIVO `.env` Y VOLÚMENES DE DOCKER ( NIVEL 2: SEGURIDAD, BUENA PRÁCTICA ) 🔧
 
 - **Para cumplir con buenas prácticas de seguridad, todas las credenciales (contraseñas, correos, nombres, etc.) se han extraen del archivo `docker-compose.yml` y se almacenan en un archivo llamado `.env` desde el cual se interpolarán las variables de entorno. Este archivo contiene:**
