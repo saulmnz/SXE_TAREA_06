@@ -1,9 +1,15 @@
 # TAREA 06 : INSTALACIÓN DE UN SGE 🐋⚓
 
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Compose](https://img.shields.io/badge/docker--compose-384d54?logo=docker&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
+![PrestaShop](https://img.shields.io/badge/PrestaShop-DF0067?logo=prestashop&logoColor=white)
+![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?logo=phpmyadmin&logoColor=white)
 
 ## ESTRUCTURA DEL ARCHIVO `docker-compose.yml` ( NIVEL 1 + NIVEL 2 ) 🏗️
 
-**En esta práctica definiremos un entorno de contenedores multi-servicio para desplegar PrestaShop de forma local. Está compuesto por tres servicios principales:**
+> [!NOTA]
+> **En esta práctica definiremos un entorno de contenedores multi-servicio para desplegar PrestaShop de forma local. Está compuesto por tres servicios principales:**
 
 ### SERVICIOS DEFINIDOS 🧰
 
