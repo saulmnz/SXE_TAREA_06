@@ -12,7 +12,7 @@
 
 <br>
 
-1. ## SERVICIOS DEFINIDOS 🧰
+## 1. SERVICIOS DEFINIDOS 🧰
 
 **- **`db`**: Servicio de base de datos MariaDB que almacena toda la información de PrestaShop. Usa un volumen para persistir los datos en `/var/lib/mysql` y carga sus credenciales desde el archivo `.env`.**
 
@@ -78,7 +78,7 @@ volumes:
 
 <br>
 
-2. ## ARCHIVO `.env` Y VOLÚMENES DE DOCKER ( NIVEL 2: SEGURIDAD, BUENA PRÁCTICA ) 🔧
+## 2. ARCHIVO `.env` Y VOLÚMENES DE DOCKER ( NIVEL 2: SEGURIDAD, BUENA PRÁCTICA ) 🔧
 
 - **Para cumplir con buenas prácticas de seguridad, todas las credenciales (contraseñas, correos, nombres, etc.) se han extraen del archivo `docker-compose.yml` y se almacenan en un archivo llamado `.env` desde el cual se interpolarán las variables de entorno. Este archivo contiene:**
 
@@ -100,7 +100,7 @@ ADMIN_PASSWD=renaido
 
 <br>
 
-3. ## HEALTHCHECK ( NIVEL 3 ) 💡
+## 3. HEALTHCHECK ( NIVEL 3 ) 💡
 
 -  **Archivo de configuración .yml con HEALTHCHECK integrado** 
 
