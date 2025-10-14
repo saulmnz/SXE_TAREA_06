@@ -10,7 +10,9 @@
 
 > ℹ️ **En esta práctica definiremos un entorno de contenedores multi-servicio para desplegar PrestaShop de forma local...**
 
-### SERVICIOS DEFINIDOS 🧰
+---
+
+## SERVICIOS DEFINIDOS 🧰
 
 **- **`db`**: Servicio de base de datos MariaDB que almacena toda la información de PrestaShop. Usa un volumen para persistir los datos en `/var/lib/mysql` y carga sus credenciales desde el archivo `.env`.**
 
